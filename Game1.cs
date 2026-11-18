@@ -64,7 +64,7 @@ namespace MonoGame_1___Adding_Content
             // _spriteBatch.Draw(dinoTexture, new Vector2(10, 10), Color.White);
             // _spriteBatch.Draw(dinoTexture, new Vector2(300, 10), Color.White);
             _spriteBatch.Draw(Court, new Vector2(0, 0), Color.White);
-            _spriteBatch.Draw(LeBronJames, new Vector2(10, 10), Color.White);
+            _spriteBatch.Draw(LeBronJames, new Vector2(400, 130), Color.White);
             
 
             _spriteBatch.End();
