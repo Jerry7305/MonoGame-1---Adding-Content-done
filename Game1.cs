@@ -12,8 +12,9 @@ namespace MonoGame_1___Adding_Content
         Rectangle window;
 
         Texture2D dinoTexture;
-        Texture2D LeBronJames;
-        Texture2D Court;
+        Texture2D leBronJamesTexture;
+        Texture2D courtTexture;
+        Texture2D victorTexture;
         public Game1()
         {
             _graphics = new GraphicsDeviceManager(this);
@@ -42,6 +43,7 @@ namespace MonoGame_1___Adding_Content
            
             LeBronJames = Content.Load<Texture2D>("LeBron");
             Court = Content.Load<Texture2D>("Court2");
+            Victor = Content.Load<Texture2D>350, 100, 400, 400);
         }
 
         protected override void Update(GameTime gameTime)
@@ -56,7 +58,7 @@ namespace MonoGame_1___Adding_Content
 
         protected override void Draw(GameTime gameTime)
         {
-            GraphicsDevice.Clear(Color.Red);
+            GraphicsDevice.Clear(Color.Red); 
 
             // TODO: Add your drawing code here
             _spriteBatch.Begin();
@@ -65,6 +67,7 @@ namespace MonoGame_1___Adding_Content
             // _spriteBatch.Draw(dinoTexture, new Vector2(300, 10), Color.White);
             _spriteBatch.Draw(Court, new Vector2(0, 0), Color.White);
             _spriteBatch.Draw(LeBronJames, new Vector2(400, 130), Color.White);
+            _spriteBatch.Draw(Victor, new Rectangle(350, 100, 400, 400), Color.White);
             
 
             _spriteBatch.End();
