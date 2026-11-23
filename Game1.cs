@@ -15,6 +15,8 @@ namespace MonoGame_1___Adding_Content
         Texture2D leBronJamesTexture;
         Texture2D courtTexture;
         Texture2D victorTexture;
+        Texture2D green1Texture;
+        Texture2D green2Texture;
         public Game1()
         {
             _graphics = new GraphicsDeviceManager(this);
@@ -41,9 +43,11 @@ namespace MonoGame_1___Adding_Content
 
             // TODO: use this.Content to load your game content here
            
-            LeBronJames = Content.Load<Texture2D>("LeBron");
-            Court = Content.Load<Texture2D>("Court2");
-            Victor = Content.Load<Texture2D>350, 100, 400, 400);
+            leBronJamesTexture = Content.Load<Texture2D>("LeBron");
+            courtTexture = Content.Load<Texture2D>("Court2");
+            victorTexture = Content.Load<Texture2D>("Victor");
+            green1Texture = Content.Load<Texture2D>("Green1");
+            green2Texture = Content.Load<Texture2D>("Green2");
         }
 
         protected override void Update(GameTime gameTime)
@@ -65,9 +69,11 @@ namespace MonoGame_1___Adding_Content
 
             // _spriteBatch.Draw(dinoTexture, new Vector2(10, 10), Color.White);
             // _spriteBatch.Draw(dinoTexture, new Vector2(300, 10), Color.White);
-            _spriteBatch.Draw(Court, new Vector2(0, 0), Color.White);
-            _spriteBatch.Draw(LeBronJames, new Vector2(400, 130), Color.White);
-            _spriteBatch.Draw(Victor, new Rectangle(350, 100, 400, 400), Color.White);
+            _spriteBatch.Draw(courtTexture, new Vector2(0, 0), Color.White);
+            _spriteBatch.Draw(leBronJamesTexture, new Vector2(400, 130), Color.White);
+            _spriteBatch.Draw(victorTexture, new Rectangle(225, 80, 400, 400), Color.White);
+            _spriteBatch.Draw(green1Texture, new Vector2 (420, 110), Color.White);
+            _spriteBatch.Draw(green2Texture, new Vector2(370, 185), Color.White);
             
 
             _spriteBatch.End();
